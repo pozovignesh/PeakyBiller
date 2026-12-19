@@ -1,0 +1,31 @@
+@use './variables' as *;
+@use './mixins' as *;
+
+:root {
+  --pb-emerald: #{$pb-emerald};
+  --pb-emerald-hover: #{$pb-emerald-hover};
+  --pb-sidebar: #{$pb-sidebar-bg};
+  --pb-dark-card: #{$pb-dark-card};
+  --pb-mint-tint: #{$pb-mint-tint};
+  --pb-slate: #{$pb-slate-900};
+  --pb-muted: #{$pb-slate-500};
+  --pb-white: #{$pb-surface};
+}
+
+.pb-app-root {
+  font-family: $pb-font-sans;
+  color: $pb-slate-900;
+  background-color: $pb-canvas;
+}
+
+.pb-card {
+  @include pb-card;
+}
+
+.pb-dark-panel {
+  @include pb-dark-panel;
+}
+
+.pb-mono-num {
+  @include pb-tabular-nums;
+}

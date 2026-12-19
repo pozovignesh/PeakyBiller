@@ -1,0 +1,62 @@
+[
+  {
+    "tenant_id": "ten_birmingham",
+    "name": "Garrison Retail & Spirits",
+    "slug": "garrison-retail",
+    "region": "eu-west-2",
+    "country_code": "GB",
+    "currency_code": "GBP",
+    "currency_exponent": 2,
+    "timezone": "Europe/London",
+    "plan_id": "plan_scale",
+    "status": "active",
+    "mrr_minor": 14900,
+    "active_terminals": 8,
+    "created_at": "2026-01-12T09:15:00Z"
+  },
+  {
+    "tenant_id": "ten_mumbai_01",
+    "name": "Bombay Spice Mart",
+    "slug": "bombay-spice-mart",
+    "region": "ap-south-1",
+    "country_code": "IN",
+    "currency_code": "INR",
+    "currency_exponent": 2,
+    "timezone": "Asia/Kolkata",
+    "plan_id": "plan_growth",
+    "status": "active",
+    "mrr_minor": 4900,
+    "active_terminals": 4,
+    "created_at": "2026-02-04T11:30:00Z"
+  },
+  {
+    "tenant_id": "ten_dubai_01",
+    "name": "Al Noor Electronics LLC",
+    "slug": "al-noor-electronics",
+    "region": "me-central-1",
+    "country_code": "AE",
+    "currency_code": "AED",
+    "currency_exponent": 2,
+    "timezone": "Asia/Dubai",
+    "plan_id": "plan_scale",
+    "status": "active",
+    "mrr_minor": 14900,
+    "active_terminals": 6,
+    "created_at": "2026-03-19T08:00:00Z"
+  },
+  {
+    "tenant_id": "ten_austin_01",
+    "name": "Lone Star Hardware Co.",
+    "slug": "lone-star-hardware",
+    "region": "us-east-1",
+    "country_code": "US",
+    "currency_code": "USD",
+    "currency_exponent": 2,
+    "timezone": "America/Chicago",
+    "plan_id": "plan_starter",
+    "status": "suspended",
+    "mrr_minor": 1900,
+    "active_terminals": 1,
+    "created_at": "2026-04-02T16:45:00Z"
+  }
+]

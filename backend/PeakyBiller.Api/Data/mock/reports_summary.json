@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-19T05:00:00Z",
+  "total_mrr_minor": 36600,
+  "mrr_currency_code": "USD",
+  "active_tenants": 3,
+  "total_bills_processed": 124890,
+  "sync_success_rate_bps": 9998,
+  "tenant_revenues": [
+    {
+      "tenant_id": "ten_mumbai_01",
+      "tenant_name": "Bombay Spice Mart",
+      "currency_code": "INR",
+      "currency_exponent": 2,
+      "gross_sales_minor": 18425000,
+      "tax_collected_minor": 2145000,
+      "invoice_count": 4120
+    },
+    {
+      "tenant_id": "ten_birmingham",
+      "tenant_name": "Garrison Retail & Spirits",
+      "currency_code": "GBP",
+      "currency_exponent": 2,
+      "gross_sales_minor": 9450000,
+      "tax_collected_minor": 1575000,
+      "invoice_count": 2890
+    },
+    {
+      "tenant_id": "ten_dubai_01",
+      "tenant_name": "Al Noor Electronics LLC",
+      "currency_code": "AED",
+      "currency_exponent": 2,
+      "gross_sales_minor": 14200000,
+      "tax_collected_minor": 676190,
+      "invoice_count": 1950
+    }
+  ],
+  "daily_sales": [
+    {
+      "date": "2026-12-17",
+      "tenant_id": "ten_mumbai_01",
+      "currency_code": "INR",
+      "gross_sales_minor": 5420000,
+      "invoice_count": 134
+    },
+    {
+      "date": "2026-12-18",
+      "tenant_id": "ten_mumbai_01",
+      "currency_code": "INR",
+      "gross_sales_minor": 6180000,
+      "invoice_count": 152
+    },
+    {
+      "date": "2026-12-18",
+      "tenant_id": "ten_birmingham",
+      "currency_code": "GBP",
+      "gross_sales_minor": 312000,
+      "invoice_count": 88
+    }
+  ],
+  "tax_breakdown": [
+    {
+      "tenant_id": "ten_mumbai_01",
+      "tax_regime": "GST",
+      "currency_code": "INR",
+      "taxable_amount_minor": 16280000,
+      "tax_collected_minor": 2145000
+    },
+    {
+      "tenant_id": "ten_birmingham",
+      "tax_regime": "VAT",
+      "currency_code": "GBP",
+      "taxable_amount_minor": 7875000,
+      "tax_collected_minor": 1575000
+    },
+    {
+      "tenant_id": "ten_dubai_01",
+      "tax_regime": "VAT",
+      "currency_code": "AED",
+      "taxable_amount_minor": 13523810,
+      "tax_collected_minor": 676190
+    }
+  ]
+}

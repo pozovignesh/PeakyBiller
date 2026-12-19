@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cust-walkin",
+    "name": "Walk-in Customer",
+    "phone": "+91 00000 00000",
+    "stateCode": "29",
+    "creditBalanceMinor": 0,
+    "totalSpentMinor": 0,
+    "invoiceCount": 0,
+    "createdAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "cust-001",
+    "name": "Aarav Mehta",
+    "phone": "+91 98450 11223",
+    "email": "aarav.mehta@example.in",
+    "stateCode": "29",
+    "address": "Indiranagar 100ft Rd, Bengaluru",
+    "creditBalanceMinor": 0,
+    "totalSpentMinor": 845000,
+    "invoiceCount": 14,
+    "createdAt": "2026-04-12T10:15:00Z"
+  },
+  {
+    "id": "cust-002",
+    "name": "Shelby Retail Ventures LLP",
+    "phone": "+91 99001 44556",
+    "email": "accounts@shelbyretail.in",
+    "gstin": "29AABCS1429B1Z5",
+    "stateCode": "29",
+    "address": "MG Road, Bengaluru, Karnataka",
+    "creditBalanceMinor": 125000,
+    "totalSpentMinor": 4280000,
+    "invoiceCount": 29,
+    "createdAt": "2026-02-08T09:30:00Z"
+  },
+  {
+    "id": "cust-003",
+    "name": "Priya Nair",
+    "phone": "+91 97400 77889",
+    "email": "priya.nair@example.in",
+    "stateCode": "29",
+    "address": "Koramangala 4th Block, Bengaluru",
+    "creditBalanceMinor": 0,
+    "totalSpentMinor": 319000,
+    "invoiceCount": 6,
+    "createdAt": "2026-07-19T14:20:00Z"
+  },
+  {
+    "id": "cust-004",
+    "name": "Kaveri Hospitality Group",
+    "phone": "+91 98200 33445",
+    "email": "procurement@kaverihospitality.in",
+    "gstin": "27AAACK8812N1Z2",
+    "stateCode": "27",
+    "address": "Bandra West, Mumbai, Maharashtra",
+    "creditBalanceMinor": 0,
+    "totalSpentMinor": 2650000,
+    "invoiceCount": 11,
+    "createdAt": "2026-05-03T11:45:00Z"
+  },
+  {
+    "id": "cust-005",
+    "name": "Rohan Deshmukh",
+    "phone": "+91 96111 90876",
+    "stateCode": "29",
+    "address": "Jayanagar 3rd Block, Bengaluru",
+    "creditBalanceMinor": 45000,
+    "totalSpentMinor": 182500,
+    "invoiceCount": 4,
+    "createdAt": "2026-09-22T16:10:00Z"
+  }
+]

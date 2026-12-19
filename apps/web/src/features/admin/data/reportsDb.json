@@ -1,0 +1,94 @@
+{
+  "overview": {
+    "mrr_minor": 202140800,
+    "mrr_currency": "INR",
+    "mrr_growth_percent": 14.6,
+    "active_tenants": 792,
+    "total_tenants": 814,
+    "total_bills_processed": 12482910,
+    "sync_health_percent": 99.98,
+    "databases": [
+      {
+        "db_name": "db_common",
+        "engine": "PostgreSQL 16 (Common Master)",
+        "status": "healthy",
+        "latency_ms": 14,
+        "uptime_percent": 99.99
+      },
+      {
+        "db_name": "db_billing",
+        "engine": "PostgreSQL 16 (Sharded Billing)",
+        "status": "healthy",
+        "latency_ms": 19,
+        "uptime_percent": 99.98
+      },
+      {
+        "db_name": "db_reports",
+        "engine": "ClickHouse 24 (OLAP Reports)",
+        "status": "healthy",
+        "latency_ms": 28,
+        "uptime_percent": 99.97
+      }
+    ]
+  },
+  "monthlyRevenue": [
+    { "month": "Jul", "mrr_minor": 142500000, "bills_processed": 1540000, "active_tenants": 635 },
+    { "month": "Aug", "mrr_minor": 154200000, "bills_processed": 1690000, "active_tenants": 668 },
+    { "month": "Sep", "mrr_minor": 166800000, "bills_processed": 1820000, "active_tenants": 701 },
+    { "month": "Oct", "mrr_minor": 179100000, "bills_processed": 2010000, "active_tenants": 738 },
+    { "month": "Nov", "mrr_minor": 190400000, "bills_processed": 2180000, "active_tenants": 764 },
+    { "month": "Dec", "mrr_minor": 202140800, "bills_processed": 2345000, "active_tenants": 792 }
+  ],
+  "regionalBreakdown": [
+    {
+      "region": "South Asia (India)",
+      "country_code": "IN",
+      "currency_code": "INR",
+      "tenant_count": 594,
+      "bills_processed": 8920400,
+      "gmv_minor": 48120000000,
+      "tax_collected_minor": 6255600000,
+      "mrr_minor": 148200000
+    },
+    {
+      "region": "Middle East (UAE)",
+      "country_code": "AE",
+      "currency_code": "AED",
+      "tenant_count": 82,
+      "bills_processed": 1410200,
+      "gmv_minor": 482000000,
+      "tax_collected_minor": 24100000,
+      "mrr_minor": 21400000
+    },
+    {
+      "region": "Europe (UK)",
+      "country_code": "GB",
+      "currency_code": "GBP",
+      "tenant_count": 68,
+      "bills_processed": 1120500,
+      "gmv_minor": 184000000,
+      "tax_collected_minor": 36800000,
+      "mrr_minor": 16800000
+    },
+    {
+      "region": "APAC (Singapore)",
+      "country_code": "SG",
+      "currency_code": "SGD",
+      "tenant_count": 41,
+      "bills_processed": 612800,
+      "gmv_minor": 142000000,
+      "tax_collected_minor": 12780000,
+      "mrr_minor": 9840800
+    },
+    {
+      "region": "North America (US)",
+      "country_code": "US",
+      "currency_code": "USD",
+      "tenant_count": 29,
+      "bills_processed": 419010,
+      "gmv_minor": 198000000,
+      "tax_collected_minor": 17572500,
+      "mrr_minor": 5900000
+    }
+  ]
+}

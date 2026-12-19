@@ -1,0 +1,21 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.pb-billing-shell {
+  min-height: 100vh;
+  background-color: $pb-canvas;
+}
+
+.pb-billing-sidebar {
+  background-color: $pb-sidebar-bg;
+  color: $pb-surface;
+}
+
+.pb-billing-receipt-paper {
+  @include pb-card(1.5rem);
+  border-color: $pb-border;
+}
+
+.pb-billing-pos-grid {
+  scroll-behavior: smooth;
+}

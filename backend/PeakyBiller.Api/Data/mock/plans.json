@@ -1,0 +1,53 @@
+[
+  {
+    "plan_id": "plan_starter",
+    "code": "STARTER",
+    "name": "Starter Counter",
+    "currency_code": "USD",
+    "currency_exponent": 2,
+    "monthly_price_minor": 1900,
+    "annual_price_minor": 19000,
+    "max_terminals": 2,
+    "is_active": true,
+    "features": {
+      "offline_pos": true,
+      "gst_vat_engine": true,
+      "multi_store_sync": false,
+      "api_webhooks": false
+    }
+  },
+  {
+    "plan_id": "plan_growth",
+    "code": "GROWTH",
+    "name": "Growth Multi-Counter",
+    "currency_code": "USD",
+    "currency_exponent": 2,
+    "monthly_price_minor": 4900,
+    "annual_price_minor": 49000,
+    "max_terminals": 10,
+    "is_active": true,
+    "features": {
+      "offline_pos": true,
+      "gst_vat_engine": true,
+      "multi_store_sync": true,
+      "api_webhooks": false
+    }
+  },
+  {
+    "plan_id": "plan_scale",
+    "code": "SCALE",
+    "name": "Enterprise Scale",
+    "currency_code": "USD",
+    "currency_exponent": 2,
+    "monthly_price_minor": 14900,
+    "annual_price_minor": 149000,
+    "max_terminals": 100,
+    "is_active": true,
+    "features": {
+      "offline_pos": true,
+      "gst_vat_engine": true,
+      "multi_store_sync": true,
+      "api_webhooks": true
+    }
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "sm-001",
+    "productId": "prod-001",
+    "productName": "Assam Gold Leaf Tea 500g",
+    "sku": "PB-TEA-001",
+    "type": "PURCHASE",
+    "quantityDelta": 50,
+    "previousStock": 16,
+    "newStock": 66,
+    "referenceId": "PO-2026-411",
+    "reason": "Morning supplier restock",
+    "createdAt": "2026-12-19T07:30:00Z"
+  },
+  {
+    "id": "sm-002",
+    "productId": "prod-001",
+    "productName": "Assam Gold Leaf Tea 500g",
+    "sku": "PB-TEA-001",
+    "type": "SALE",
+    "quantityDelta": -2,
+    "previousStock": 66,
+    "newStock": 64,
+    "referenceId": "PB-2026-1001",
+    "reason": "POS Sale PB-2026-1001",
+    "createdAt": "2026-12-19T09:12:00Z"
+  },
+  {
+    "id": "sm-003",
+    "productId": "prod-007",
+    "productName": "65W GaN Fast USB-C Charger",
+    "sku": "PB-ELC-007",
+    "type": "SALE",
+    "quantityDelta": -2,
+    "previousStock": 16,
+    "newStock": 14,
+    "referenceId": "PB-2026-1002",
+    "reason": "POS Sale PB-2026-1002",
+    "createdAt": "2026-12-19T09:45:00Z"
+  },
+  {
+    "id": "sm-004",
+    "productId": "prod-008",
+    "productName": "Braided Type-C Data Cable 1.5m",
+    "sku": "PB-ELC-008",
+    "type": "ADJUSTMENT",
+    "quantityDelta": -2,
+    "previousStock": 6,
+    "newStock": 4,
+    "reason": "Damaged packaging write-off",
+    "createdAt": "2026-12-19T09:50:00Z"
+  }
+]

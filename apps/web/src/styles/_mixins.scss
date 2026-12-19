@@ -1,0 +1,28 @@
+@use './variables' as *;
+
+@mixin pb-card($padding: 1.25rem) {
+  background-color: $pb-surface;
+  border: 1px solid $pb-border;
+  border-radius: $pb-radius-md;
+  padding: $padding;
+  box-shadow: $pb-shadow-xs;
+}
+
+@mixin pb-dark-panel($padding: 1.5rem) {
+  background-color: $pb-sidebar-bg;
+  color: $pb-surface;
+  border-radius: $pb-radius-lg;
+  padding: $padding;
+}
+
+@mixin pb-tabular-nums {
+  font-family: $pb-font-mono;
+  font-variant-numeric: tabular-nums;
+}
+
+@mixin pb-focus-ring {
+  &:focus-visible {
+    outline: 2px solid $pb-emerald;
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "tax_rule_id": "tax_in_gst_5",
+    "tenant_id": "global",
+    "country_code": "IN",
+    "tax_regime": "GST",
+    "name": "India GST 5%",
+    "rate_bps": 500,
+    "is_inclusive": false,
+    "is_active": true,
+    "components": [
+      { "code": "CGST", "rate_bps": 250 },
+      { "code": "SGST", "rate_bps": 250 }
+    ]
+  },
+  {
+    "tax_rule_id": "tax_in_gst_18",
+    "tenant_id": "global",
+    "country_code": "IN",
+    "tax_regime": "GST",
+    "name": "India GST 18%",
+    "rate_bps": 1800,
+    "is_inclusive": false,
+    "is_active": true,
+    "components": [
+      { "code": "CGST", "rate_bps": 900 },
+      { "code": "SGST", "rate_bps": 900 }
+    ]
+  },
+  {
+    "tax_rule_id": "tax_gb_vat_20",
+    "tenant_id": "global",
+    "country_code": "GB",
+    "tax_regime": "VAT",
+    "name": "UK Standard VAT 20%",
+    "rate_bps": 2000,
+    "is_inclusive": true,
+    "is_active": true,
+    "components": [
+      { "code": "VAT", "rate_bps": 2000 }
+    ]
+  },
+  {
+    "tax_rule_id": "tax_ae_vat_5",
+    "tenant_id": "global",
+    "country_code": "AE",
+    "tax_regime": "VAT",
+    "name": "UAE Standard VAT 5%",
+    "rate_bps": 500,
+    "is_inclusive": false,
+    "is_active": true,
+    "components": [
+      { "code": "VAT", "rate_bps": 500 }
+    ]
+  }
+]

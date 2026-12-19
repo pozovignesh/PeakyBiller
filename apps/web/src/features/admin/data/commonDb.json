@@ -1,0 +1,350 @@
+{
+  "tenants": [
+    {
+      "tenant_id": "tnt_1001",
+      "name": "Garrison Fresh Mart",
+      "owner_email": "ops@garrisonmart.in",
+      "region": "South Asia (Mumbai)",
+      "country_code": "IN",
+      "currency_code": "INR",
+      "plan_code": "enterprise",
+      "status": "active",
+      "store_count": 24,
+      "terminal_count": 68,
+      "created_at": "2025-03-14T09:15:00Z",
+      "last_sync_at": "2026-12-19T05:28:12Z"
+    },
+    {
+      "tenant_id": "tnt_1002",
+      "name": "Shelby Roasters & Bakery",
+      "owner_email": "billing@shelbyroasters.co.uk",
+      "region": "Europe (London)",
+      "country_code": "GB",
+      "currency_code": "GBP",
+      "plan_code": "growth",
+      "status": "active",
+      "store_count": 7,
+      "terminal_count": 19,
+      "created_at": "2025-06-02T11:30:00Z",
+      "last_sync_at": "2026-12-19T05:27:45Z"
+    },
+    {
+      "tenant_id": "tnt_1003",
+      "name": "Small Heath Pharmacy Group",
+      "owner_email": "admin@smallheathrx.in",
+      "region": "South Asia (Bengaluru)",
+      "country_code": "IN",
+      "currency_code": "INR",
+      "plan_code": "enterprise",
+      "status": "active",
+      "store_count": 42,
+      "terminal_count": 115,
+      "created_at": "2024-11-20T08:00:00Z",
+      "last_sync_at": "2026-12-19T05:29:01Z"
+    },
+    {
+      "tenant_id": "tnt_1004",
+      "name": "Camden Hardware Supply",
+      "owner_email": "accounts@camdenhardware.com",
+      "region": "North America (New York)",
+      "country_code": "US",
+      "currency_code": "USD",
+      "plan_code": "growth",
+      "status": "active",
+      "store_count": 5,
+      "terminal_count": 14,
+      "created_at": "2025-09-10T14:22:00Z",
+      "last_sync_at": "2026-12-19T05:24:30Z"
+    },
+    {
+      "tenant_id": "tnt_1005",
+      "name": "Al Wasl Electronics",
+      "owner_email": "finance@alwasl.ae",
+      "region": "Middle East (Dubai)",
+      "country_code": "AE",
+      "currency_code": "AED",
+      "plan_code": "enterprise",
+      "status": "active",
+      "store_count": 12,
+      "terminal_count": 36,
+      "created_at": "2025-08-01T07:45:00Z",
+      "last_sync_at": "2026-12-19T05:28:50Z"
+    },
+    {
+      "tenant_id": "tnt_1006",
+      "name": "Marina Bay Minimart",
+      "owner_email": "hello@marinabaymart.sg",
+      "region": "APAC (Singapore)",
+      "country_code": "SG",
+      "currency_code": "SGD",
+      "plan_code": "starter",
+      "status": "trial",
+      "store_count": 2,
+      "terminal_count": 4,
+      "created_at": "2026-12-08T04:10:00Z",
+      "last_sync_at": "2026-12-19T05:19:11Z"
+    },
+    {
+      "tenant_id": "tnt_1007",
+      "name": "Deccan Spice & Provisions",
+      "owner_email": "pos@deccanspice.in",
+      "region": "South Asia (Hyderabad)",
+      "country_code": "IN",
+      "currency_code": "INR",
+      "plan_code": "starter",
+      "status": "suspended",
+      "store_count": 3,
+      "terminal_count": 6,
+      "created_at": "2025-04-18T12:00:00Z",
+      "last_sync_at": "2026-12-12T18:40:00Z"
+    },
+    {
+      "tenant_id": "tnt_1008",
+      "name": "Bandra Organic Grocers",
+      "owner_email": "team@bandraorganic.in",
+      "region": "South Asia (Mumbai)",
+      "country_code": "IN",
+      "currency_code": "INR",
+      "plan_code": "growth",
+      "status": "active",
+      "store_count": 9,
+      "terminal_count": 22,
+      "created_at": "2026-01-15T10:05:00Z",
+      "last_sync_at": "2026-12-19T05:26:03Z"
+    }
+  ],
+  "featureFlags": [
+    {
+      "key": "offline_pos_sync",
+      "label": "Offline-First Counter Sync",
+      "description": "Allow IndexedDB queue and automatic background reconciliation when internet drops.",
+      "enabled_globally": true
+    },
+    {
+      "key": "gst_einvoice_irn",
+      "label": "GST e-Invoice & IRN",
+      "description": "Real-time IRP QR generation and GSTR-1 export for Indian GST tenants.",
+      "enabled_globally": true
+    },
+    {
+      "key": "multi_store_transfer",
+      "label": "Multi-Store Stock Transfers",
+      "description": "Inter-branch stock movement approvals and consolidated inventory ledger.",
+      "enabled_globally": true
+    },
+    {
+      "key": "upi_dynamic_qr",
+      "label": "Dynamic UPI QR Checkout",
+      "description": "Generate per-bill dynamic UPI QR codes with instant webhook settlement.",
+      "enabled_globally": true
+    },
+    {
+      "key": "ai_reorder_alerts",
+      "label": "Predictive Reorder Alerts",
+      "description": "Automated low-stock velocity alerts across high-turnover SKUs.",
+      "enabled_globally": false
+    }
+  ],
+  "plans": [
+    {
+      "plan_code": "starter",
+      "name": "Starter",
+      "description": "Single-counter or small retail shops starting with fast 3-second billing.",
+      "currency_code": "INR",
+      "monthly_price_minor": 99900,
+      "annual_price_minor": 999000,
+      "max_stores": 2,
+      "max_terminals": 4,
+      "active_tenants": 412,
+      "feature_flags": {
+        "offline_pos_sync": true,
+        "gst_einvoice_irn": false,
+        "multi_store_transfer": false,
+        "upi_dynamic_qr": true,
+        "ai_reorder_alerts": false
+      }
+    },
+    {
+      "plan_code": "growth",
+      "name": "Growth",
+      "description": "Growing multi-counter brands requiring GST returns, UPI, and branch transfers.",
+      "currency_code": "INR",
+      "monthly_price_minor": 299900,
+      "annual_price_minor": 2999000,
+      "max_stores": 15,
+      "max_terminals": 40,
+      "active_tenants": 286,
+      "feature_flags": {
+        "offline_pos_sync": true,
+        "gst_einvoice_irn": true,
+        "multi_store_transfer": true,
+        "upi_dynamic_qr": true,
+        "ai_reorder_alerts": false
+      }
+    },
+    {
+      "plan_code": "enterprise",
+      "name": "Enterprise",
+      "description": "High-volume retail chains with dedicated ClickHouse analytics and custom SLAs.",
+      "currency_code": "INR",
+      "monthly_price_minor": 799900,
+      "annual_price_minor": 7999000,
+      "max_stores": 250,
+      "max_terminals": 1000,
+      "active_tenants": 94,
+      "feature_flags": {
+        "offline_pos_sync": true,
+        "gst_einvoice_irn": true,
+        "multi_store_transfer": true,
+        "upi_dynamic_qr": true,
+        "ai_reorder_alerts": true
+      }
+    }
+  ],
+  "currencies": [
+    {
+      "currency_code": "INR",
+      "name": "Indian Rupee",
+      "symbol": "INR",
+      "minor_units": 2,
+      "is_default": true,
+      "is_active": true
+    },
+    {
+      "currency_code": "USD",
+      "name": "US Dollar",
+      "symbol": "$",
+      "minor_units": 2,
+      "is_default": false,
+      "is_active": true
+    },
+    {
+      "currency_code": "GBP",
+      "name": "British Pound",
+      "symbol": "£",
+      "minor_units": 2,
+      "is_default": false,
+      "is_active": true
+    },
+    {
+      "currency_code": "AED",
+      "name": "UAE Dirham",
+      "symbol": "AED",
+      "minor_units": 2,
+      "is_default": false,
+      "is_active": true
+    },
+    {
+      "currency_code": "SGD",
+      "name": "Singapore Dollar",
+      "symbol": "S$",
+      "minor_units": 2,
+      "is_default": false,
+      "is_active": true
+    }
+  ],
+  "taxRules": [
+    {
+      "tax_id": "tax_in_gst_0",
+      "country_code": "IN",
+      "region_name": "India",
+      "tax_type": "GST",
+      "slab_name": "Exempt / Essential Goods (0%)",
+      "rate_bps": 0,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_in_gst_5",
+      "country_code": "IN",
+      "region_name": "India",
+      "tax_type": "GST",
+      "slab_name": "GST Standard 5%",
+      "rate_bps": 500,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_in_gst_12",
+      "country_code": "IN",
+      "region_name": "India",
+      "tax_type": "GST",
+      "slab_name": "GST Standard 12%",
+      "rate_bps": 1200,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_in_gst_18",
+      "country_code": "IN",
+      "region_name": "India",
+      "tax_type": "GST",
+      "slab_name": "GST Standard 18%",
+      "rate_bps": 1800,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_in_gst_28",
+      "country_code": "IN",
+      "region_name": "India",
+      "tax_type": "GST",
+      "slab_name": "GST Luxury 28%",
+      "rate_bps": 2800,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_ae_vat_5",
+      "country_code": "AE",
+      "region_name": "United Arab Emirates",
+      "tax_type": "VAT",
+      "slab_name": "UAE Standard VAT 5%",
+      "rate_bps": 500,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_gb_vat_20",
+      "country_code": "GB",
+      "region_name": "United Kingdom",
+      "tax_type": "VAT",
+      "slab_name": "UK Standard VAT 20%",
+      "rate_bps": 2000,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_sg_gst_9",
+      "country_code": "SG",
+      "region_name": "Singapore",
+      "tax_type": "GST",
+      "slab_name": "Singapore GST 9%",
+      "rate_bps": 900,
+      "is_compound": false,
+      "is_active": true
+    },
+    {
+      "tax_id": "tax_us_ny_887",
+      "country_code": "US",
+      "region_name": "United States (NY)",
+      "tax_type": "SALES_TAX",
+      "slab_name": "NYC Combined Sales Tax 8.875%",
+      "rate_bps": 888,
+      "is_compound": false,
+      "is_active": true
+    }
+  ],
+  "settings": {
+    "db_mode": "MockJson",
+    "api_base_url": "https://api.peakybiller.internal/v1",
+    "sync_interval_seconds": 15,
+    "offline_queue_max_hours": 72,
+    "webhook_url": "https://hooks.peakybiller.internal/billing-events",
+    "rate_limit_rpm": 2400,
+    "audit_retention_days": 365,
+    "enforce_mfa_admins": true,
+    "api_key_prefix": "pk_live_98a4...e71c",
+    "last_rotated_at": "2026-11-01T00:00:00Z"
+  }
+}

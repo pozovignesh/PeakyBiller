@@ -1,0 +1,136 @@
+{
+  "tenantBillingSummaries": [
+    {
+      "tenant_id": "tnt_1001",
+      "bills_processed_mtd": 184200,
+      "bills_processed_total": 2410950,
+      "gmv_minor": 1482500000,
+      "currency_code": "INR",
+      "sync_status": "healthy",
+      "pending_offline_bills": 0,
+      "avg_checkout_ms": 2950
+    },
+    {
+      "tenant_id": "tnt_1002",
+      "bills_processed_mtd": 42150,
+      "bills_processed_total": 519300,
+      "gmv_minor": 86420000,
+      "currency_code": "GBP",
+      "sync_status": "healthy",
+      "pending_offline_bills": 0,
+      "avg_checkout_ms": 3100
+    },
+    {
+      "tenant_id": "tnt_1003",
+      "bills_processed_mtd": 312800,
+      "bills_processed_total": 4980420,
+      "gmv_minor": 2945000000,
+      "currency_code": "INR",
+      "sync_status": "healthy",
+      "pending_offline_bills": 2,
+      "avg_checkout_ms": 2840
+    },
+    {
+      "tenant_id": "tnt_1004",
+      "bills_processed_mtd": 19840,
+      "bills_processed_total": 284110,
+      "gmv_minor": 112400000,
+      "currency_code": "USD",
+      "sync_status": "degraded",
+      "pending_offline_bills": 14,
+      "avg_checkout_ms": 3420
+    },
+    {
+      "tenant_id": "tnt_1005",
+      "bills_processed_mtd": 91400,
+      "bills_processed_total": 1104500,
+      "gmv_minor": 342000000,
+      "currency_code": "AED",
+      "sync_status": "healthy",
+      "pending_offline_bills": 0,
+      "avg_checkout_ms": 3020
+    },
+    {
+      "tenant_id": "tnt_1006",
+      "bills_processed_mtd": 6420,
+      "bills_processed_total": 6420,
+      "gmv_minor": 18400000,
+      "currency_code": "SGD",
+      "sync_status": "healthy",
+      "pending_offline_bills": 0,
+      "avg_checkout_ms": 3150
+    },
+    {
+      "tenant_id": "tnt_1007",
+      "bills_processed_mtd": 0,
+      "bills_processed_total": 198400,
+      "gmv_minor": 0,
+      "currency_code": "INR",
+      "sync_status": "offline",
+      "pending_offline_bills": 37,
+      "avg_checkout_ms": 0
+    },
+    {
+      "tenant_id": "tnt_1008",
+      "bills_processed_mtd": 68910,
+      "bills_processed_total": 742800,
+      "gmv_minor": 621400000,
+      "currency_code": "INR",
+      "sync_status": "healthy",
+      "pending_offline_bills": 0,
+      "avg_checkout_ms": 2990
+    }
+  ],
+  "recentSyncEvents": [
+    {
+      "event_id": "sync_9041",
+      "tenant_id": "tnt_1003",
+      "tenant_name": "Small Heath Pharmacy Group",
+      "region": "South Asia (Bengaluru)",
+      "bills_synced": 412,
+      "latency_ms": 118,
+      "status": "healthy",
+      "timestamp": "2026-12-19T05:29:01Z"
+    },
+    {
+      "event_id": "sync_9040",
+      "tenant_id": "tnt_1005",
+      "tenant_name": "Al Wasl Electronics",
+      "region": "Middle East (Dubai)",
+      "bills_synced": 129,
+      "latency_ms": 164,
+      "status": "healthy",
+      "timestamp": "2026-12-19T05:28:50Z"
+    },
+    {
+      "event_id": "sync_9039",
+      "tenant_id": "tnt_1001",
+      "tenant_name": "Garrison Fresh Mart",
+      "region": "South Asia (Mumbai)",
+      "bills_synced": 287,
+      "latency_ms": 94,
+      "status": "healthy",
+      "timestamp": "2026-12-19T05:28:12Z"
+    },
+    {
+      "event_id": "sync_9038",
+      "tenant_id": "tnt_1004",
+      "tenant_name": "Camden Hardware Supply",
+      "region": "North America (New York)",
+      "bills_synced": 48,
+      "latency_ms": 620,
+      "status": "degraded",
+      "timestamp": "2026-12-19T05:24:30Z"
+    },
+    {
+      "event_id": "sync_9037",
+      "tenant_id": "tnt_1008",
+      "tenant_name": "Bandra Organic Grocers",
+      "region": "South Asia (Mumbai)",
+      "bills_synced": 164,
+      "latency_ms": 105,
+      "status": "healthy",
+      "timestamp": "2026-12-19T05:26:03Z"
+    }
+  ]
+}

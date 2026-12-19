@@ -1,0 +1,61 @@
+// PeakyBiller Super Admin Feature Styles
+.admin-shell {
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  background-color: #0a0f0d;
+  color: #ffffff;
+}
+
+.admin-sidebar__brand {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin-sidebar__status-card {
+  background-color: #111915;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.admin-page {
+  width: 100%;
+}
+
+.admin-page-header {
+  margin-bottom: 1.5rem;
+}
+
+.admin-kpi-card {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+  transition: box-shadow 150ms ease, border-color 150ms ease;
+
+  &:hover {
+    border-color: rgba(0, 168, 89, 0.35);
+  }
+}
+
+.admin-card {
+  background-color: #ffffff;
+}
+
+.admin-table-wrap {
+  background-color: #ffffff;
+}
+
+.admin-db-pill {
+  background-color: #f8fafc;
+}
+
+.admin-form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-modal-backdrop {
+  background-color: rgba(2, 6, 23, 0.6);
+}
+
+.admin-modal-panel {
+  background-color: #ffffff;
+}
