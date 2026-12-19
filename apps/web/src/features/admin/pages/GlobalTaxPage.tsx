@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Coins, Globe, Plus, ToggleLeft, ToggleRight } from 'lucide-react';
+import './GlobalTaxPage.scss';
 import { Modal } from '../components/Modal';
 import { PageHeader } from '../components/PageHeader';
 import { StatusBadge } from '../components/StatusBadge';

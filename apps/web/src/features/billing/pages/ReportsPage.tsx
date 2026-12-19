@@ -1,3 +1,4 @@
+import './ReportsPage.scss';
 import React, { useMemo } from 'react';
 import { BarChart3, Download, FileSpreadsheet, Receipt, TrendingUp } from 'lucide-react';
 import {

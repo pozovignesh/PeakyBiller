@@ -1,3 +1,4 @@
+﻿import './Footer.scss';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUp, ArrowUpRight } from 'lucide-react';

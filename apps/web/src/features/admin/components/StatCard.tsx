@@ -1,5 +1,6 @@
 import type { LucideIcon } from 'lucide-react';
 import { ArrowUpRight } from 'lucide-react';
+import './StatCard.scss';
 
 interface StatCardProps {
   label: string;

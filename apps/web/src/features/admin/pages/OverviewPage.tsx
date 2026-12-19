@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import './OverviewPage.scss';
 import {
   Activity,
   Building2,

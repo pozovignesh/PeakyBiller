@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Check, Flag, Layers, ToggleLeft, ToggleRight } from 'lucide-react';
+import './PlansPage.scss';
 import { PageHeader } from '../components/PageHeader';
 import { StatusBadge } from '../components/StatusBadge';
 import { adminApi } from '../services/apiClient';

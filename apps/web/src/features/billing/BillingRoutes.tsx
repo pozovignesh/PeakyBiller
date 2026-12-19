@@ -1,3 +1,4 @@
+import './BillingRoutes.scss';
 import React from 'react';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import { AppLayout } from '@/features/billing/layouts/AppLayout';

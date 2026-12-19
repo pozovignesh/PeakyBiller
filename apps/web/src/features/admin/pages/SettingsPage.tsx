@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { CheckCircle2, KeyRound, RotateCcw, Save, Server, Shield } from 'lucide-react';
+import './SettingsPage.scss';
 import { PageHeader } from '../components/PageHeader';
 import { adminApi } from '../services/apiClient';
 import type { SystemSettings } from '../types/admin';

@@ -1,3 +1,4 @@
+﻿import './Loader.scss';
 import React, { useEffect, useRef, useState } from 'react';
 
 interface LoaderProps {

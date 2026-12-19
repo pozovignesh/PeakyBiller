@@ -1,3 +1,4 @@
+﻿import './FooterWordmark.scss';
 import React from 'react';
 
 export const FooterWordmark: React.FC = () => {

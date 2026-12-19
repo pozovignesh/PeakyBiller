@@ -1,6 +1,7 @@
 import React from 'react';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import './styles/admin.scss';
+import './AdminRoutes.scss';
 import { AdminLayout } from './layouts/AdminLayout';
 import { GlobalTaxPage } from './pages/GlobalTaxPage';
 import { OverviewPage } from './pages/OverviewPage';

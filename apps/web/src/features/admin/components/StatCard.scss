@@ -1,0 +1,10 @@
+// StatCard component styles
+.admin-kpi-card {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+  transition: box-shadow 150ms ease, border-color 150ms ease;
+
+  &:hover {
+    border-color: rgba(0, 168, 89, 0.35);
+  }
+}

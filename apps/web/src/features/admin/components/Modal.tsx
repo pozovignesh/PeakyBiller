@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { X } from 'lucide-react';
+import './Modal.scss';
 
 interface ModalProps {
   open: boolean;

@@ -1,3 +1,4 @@
+import './PosPage.scss';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Barcode,

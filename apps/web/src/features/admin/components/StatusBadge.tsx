@@ -1,4 +1,5 @@
 import type { DbHealthStatus, PlanCode, TenantStatus } from '../types/admin';
+import './StatusBadge.scss';
 
 type BadgeVariant = TenantStatus | DbHealthStatus | PlanCode | 'enabled' | 'disabled';
 

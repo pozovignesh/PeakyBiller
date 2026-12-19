@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { BarChart3, Download, TrendingUp } from 'lucide-react';
+import './ReportsPage.scss';
 import { PageHeader } from '../components/PageHeader';
 import { adminApi } from '../services/apiClient';
 import type { MonthlyRevenuePoint, RegionalReportRow } from '../types/admin';

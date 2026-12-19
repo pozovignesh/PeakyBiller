@@ -1,3 +1,4 @@
+﻿import './SolutionsPage.scss';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingBasket, Pill, Coffee, Shirt, Building2, Check, ArrowRight } from 'lucide-react';

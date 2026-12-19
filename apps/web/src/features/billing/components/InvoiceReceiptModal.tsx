@@ -1,3 +1,4 @@
+import './InvoiceReceiptModal.scss';
 import React from 'react';
 import { CheckCircle2, CloudOff, Printer, X } from 'lucide-react';
 import { formatMinorUnits, formatTaxRateBps } from '@peakybiller/core';

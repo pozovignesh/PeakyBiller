@@ -1,3 +1,4 @@
+﻿import './HeroSection.scss';
 import React from 'react';
 import { Headphones, IndianRupee, MousePointerClick, Sparkles } from 'lucide-react';
 import { Button } from './ui/Button';
@@ -66,7 +67,7 @@ export const HeroSection: React.FC = () => {
           </div>
 
           <p className="mt-4 text-[0.76rem] text-ink/45">
-            No card needed · Set up in 10 minutes · One account on every screen
+            No card needed Â· Set up in 10 minutes Â· One account on every screen
           </p>
 
           <ul className="mt-4 mb-[2rem] flex flex-wrap items-center justify-center gap-2">

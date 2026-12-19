@@ -1,3 +1,4 @@
+﻿import './DashboardMock.scss';
 import React from 'react';
 
 const bars = [
@@ -11,15 +12,15 @@ const bars = [
 ];
 
 const invoices = [
-  { id: 'INV-2418', name: 'Kaapi Kadaai', amount: '₹4,280', state: 'Paid' },
-  { id: 'INV-2417', name: 'Walk-in — UPI', amount: '₹1,150', state: 'Paid' },
-  { id: 'INV-2416', name: 'Nova Retail', amount: '₹12,640', state: 'Pending' },
+  { id: 'INV-2418', name: 'Kaapi Kadaai', amount: 'â‚¹4,280', state: 'Paid' },
+  { id: 'INV-2417', name: 'Walk-in â€” UPI', amount: 'â‚¹1,150', state: 'Paid' },
+  { id: 'INV-2416', name: 'Nova Retail', amount: 'â‚¹12,640', state: 'Pending' },
 ];
 
 const payments = [
-  { name: 'UPI · 4:12 pm', value: '₹2,150' },
-  { name: 'Card · 3:48 pm', value: '₹6,400' },
-  { name: 'Cash · 3:20 pm', value: '₹980' },
+  { name: 'UPI Â· 4:12 pm', value: 'â‚¹2,150' },
+  { name: 'Card Â· 3:48 pm', value: 'â‚¹6,400' },
+  { name: 'Cash Â· 3:20 pm', value: 'â‚¹980' },
 ];
 
 interface DashboardMockProps {
@@ -48,7 +49,7 @@ export const DashboardMock: React.FC<DashboardMockProps> = ({ className = '' }) 
       <div className="min-w-0 flex-1 p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3 border-b border-ink/12 pb-3">
           <div className="dash-top-left">
-            <p className="label !text-[0.58rem]">Counter 2 · Kaapi Kadaai</p>
+            <p className="label !text-[0.58rem]">Counter 2 Â· Kaapi Kadaai</p>
             <p className="mt-1.5 font-display text-[1.3rem] leading-none text-ink">
               Billing overview
             </p>
@@ -62,9 +63,9 @@ export const DashboardMock: React.FC<DashboardMockProps> = ({ className = '' }) 
 
         <div className="grid grid-cols-3 divide-x divide-ink/12 border-b border-ink/12">
           {[
-            { label: "Today's sales", value: '₹1,84,250', accent: 'text-ink' },
+            { label: "Today's sales", value: 'â‚¹1,84,250', accent: 'text-ink' },
             { label: 'Invoices', value: '312', accent: 'text-ink' },
-            { label: 'Pending', value: '₹12,400', accent: 'text-rust' },
+            { label: 'Pending', value: 'â‚¹12,400', accent: 'text-rust' },
           ].map((kpi) => (
             <div key={kpi.label} className="min-w-0 px-2 py-3 first:pl-0 sm:px-3">
               <p className="text-[0.55rem] font-medium uppercase leading-[1.3] tracking-[0.1em] text-ink/45 sm:text-[0.6rem]">
@@ -137,7 +138,7 @@ export const DashboardMock: React.FC<DashboardMockProps> = ({ className = '' }) 
           </ul>
           <div className="flex items-center justify-between border-t border-ink/12 px-3 py-1.5 text-[0.55rem] text-ink/40">
             <span className="dash-synced-label">Synced 2 min ago</span>
-            <span className="num">Counter 2 · Kaapi Kadaai</span>
+            <span className="num">Counter 2 Â· Kaapi Kadaai</span>
           </div>
         </div>
       </div>

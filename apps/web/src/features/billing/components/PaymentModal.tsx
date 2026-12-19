@@ -1,3 +1,4 @@
+import './PaymentModal.scss';
 import React, { useEffect, useState } from 'react';
 import {
   Banknote,

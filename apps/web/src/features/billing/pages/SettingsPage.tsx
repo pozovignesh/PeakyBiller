@@ -1,3 +1,4 @@
+import './SettingsPage.scss';
 import React, { useState } from 'react';
 import { CheckCircle2, Database, RefreshCw, RotateCcw, Save } from 'lucide-react';
 import { CURRENCY_META } from '@peakybiller/core';

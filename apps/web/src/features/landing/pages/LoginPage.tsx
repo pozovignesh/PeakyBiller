@@ -1,3 +1,4 @@
+﻿import './LoginPage.scss';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
@@ -387,7 +388,7 @@ export const LoginPage: React.FC = () => {
               </h1>
               <p className="mt-1.5 text-[0.86rem] text-ink/60">
                 {flow === 'email' && 'Enter your email to sign in or set up your store in seconds.'}
-                {flow === 'new-otp' && `New email — OTP sent to ${email}`}
+                {flow === 'new-otp' && `New email â€” OTP sent to ${email}`}
                 {flow === 'new-setup' && 'Email verified. Complete your store setup.'}
                 {flow === 'existing-login' && 'Welcome back. Enter your PIN or password.'}
                 {flow === 'forgot-reset' && `Verify the OTP sent to ${email} and set a new PIN.`}
@@ -576,7 +577,7 @@ export const LoginPage: React.FC = () => {
                   values={setupPin}
                   onChange={setSetupPin}
                   masked={!showSetupPin}
-                  placeholder="•"
+                  placeholder="â€¢"
                   labelPrefix="Setup PIN digit"
                 />
               </div>
@@ -676,7 +677,7 @@ export const LoginPage: React.FC = () => {
                     onChange={setLoginPin}
                     masked={!showLoginPin}
                     autoFocus
-                    placeholder="•"
+                    placeholder="â€¢"
                     labelPrefix="PIN digit"
                   />
                 )}
@@ -811,7 +812,7 @@ export const LoginPage: React.FC = () => {
                     values={resetPin}
                     onChange={setResetPin}
                     masked={!showResetPin}
-                    placeholder="•"
+                    placeholder="â€¢"
                     labelPrefix="New PIN digit"
                   />
                 )}
@@ -896,7 +897,7 @@ export const LoginPage: React.FC = () => {
         </div>
 
         <div className="hidden shrink-0 text-[0.72rem] text-ink/45 lg:block">
-          GST-ready billing · Offline sync · UPI settlement
+          GST-ready billing Â· Offline sync Â· UPI settlement
         </div>
       </section>
 
@@ -942,7 +943,7 @@ export const LoginPage: React.FC = () => {
             <div className="flex items-center justify-between text-[0.62rem] font-medium tracking-wider text-white/75">
               <span>PeakyBiller POS</span>
               <span className="rounded bg-[#00E06E]/15 px-1.5 py-0.5 text-[0.58rem] text-[#00E06E]">
-                COUNTER · 01
+                COUNTER Â· 01
               </span>
             </div>
             <div className="mt-6">
@@ -950,7 +951,7 @@ export const LoginPage: React.FC = () => {
                 UPI &amp; GST READY
               </p>
               <p className="num mt-1 text-[0.9rem] font-semibold tracking-tight text-white">
-                ₹652.00 · Paid
+                â‚¹652.00 Â· Paid
               </p>
             </div>
             <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-2.5 text-[0.62rem] text-white/65">
@@ -966,7 +967,7 @@ export const LoginPage: React.FC = () => {
             <div className="counter-pill-copy">
               <p className="text-[0.68rem] font-medium text-[#0A0A0A]/60">Today&apos;s Counter</p>
               <p className="num text-[0.98rem] font-semibold leading-tight text-[#0A0A0A]">
-                ₹48,250.00
+                â‚¹48,250.00
               </p>
             </div>
           </div>

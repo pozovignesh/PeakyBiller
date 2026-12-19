@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import './PageHeader.scss';
 
 interface PageHeaderProps {
   title: string;

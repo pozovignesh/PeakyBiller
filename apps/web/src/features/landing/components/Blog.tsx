@@ -1,3 +1,4 @@
+﻿import './Blog.scss';
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Reveal } from './ui/Reveal';

@@ -1,3 +1,4 @@
+﻿import './FeaturesPage.scss';
 import React from 'react';
 import { Receipt, Package, FileSpreadsheet, QrCode, Users, WifiOff, Check } from 'lucide-react';
 import { Navbar } from '../components/Navbar';

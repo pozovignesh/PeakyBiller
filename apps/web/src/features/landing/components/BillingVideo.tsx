@@ -1,3 +1,4 @@
+﻿import './BillingVideo.scss';
 import React from 'react';
 import { CheckCircle2, QrCode, Timer } from 'lucide-react';
 import { Reveal } from './ui/Reveal';
@@ -25,7 +26,7 @@ export const BillingVideo: React.FC = () => {
               </h2>
               <p className="mt-4 max-w-md text-[0.94rem] leading-relaxed text-ink/60">
                 Watch a real counter screen on a phone: scan the items, take the UPI payment, send
-                the invoice on WhatsApp. The clock runs the whole time — no cuts, no edits.
+                the invoice on WhatsApp. The clock runs the whole time â€” no cuts, no edits.
               </p>
 
               <div className="video-div-5 mt-7 grid max-w-md grid-cols-3 gap-3">
@@ -64,19 +65,19 @@ export const BillingVideo: React.FC = () => {
                     <div className="video-pos-items mt-3 space-y-2.5 text-[0.7rem]">
                       <div className="video-pos-row flex items-center justify-between">
                         <span className="text-white/80">Filter Coffee x2</span>
-                        <span className="num font-semibold text-white">₹120</span>
+                        <span className="num font-semibold text-white">â‚¹120</span>
                       </div>
                       <div className="video-pos-row flex items-center justify-between">
                         <span className="text-white/80">Masala Dosa x1</span>
-                        <span className="num font-semibold text-white">₹140</span>
+                        <span className="num font-semibold text-white">â‚¹140</span>
                       </div>
                       <div className="video-pos-row flex items-center justify-between">
                         <span className="text-white/80">Ghee Roast x1</span>
-                        <span className="num font-semibold text-white">₹180</span>
+                        <span className="num font-semibold text-white">â‚¹180</span>
                       </div>
                       <div className="video-pos-row flex items-center justify-between">
                         <span className="text-white/80">Badam Milk x1</span>
-                        <span className="num font-semibold text-white">₹60</span>
+                        <span className="num font-semibold text-white">â‚¹60</span>
                       </div>
                     </div>
 
@@ -84,7 +85,7 @@ export const BillingVideo: React.FC = () => {
                       <div className="video-pos-sum flex items-baseline justify-between">
                         <span className="text-[0.65rem] text-white/55">Total (incl. GST)</span>
                         <span className="num font-display text-[1.25rem] font-semibold text-white">
-                          ₹500.00
+                          â‚¹500.00
                         </span>
                       </div>
                       <div className="video-pos-upi mt-2.5 flex items-center justify-between border-t border-white/10 pt-2">
@@ -107,7 +108,7 @@ export const BillingVideo: React.FC = () => {
                 </span>
               </div>
               <p className="mt-3 text-center text-[0.72rem] text-ink/40">
-                Counter mobile view · one take
+                Counter mobile view Â· one take
               </p>
             </Reveal>
           </div>

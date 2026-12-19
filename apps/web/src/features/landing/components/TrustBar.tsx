@@ -1,3 +1,4 @@
+﻿import './TrustBar.scss';
 import React from 'react';
 import {
   CakeSlice,

@@ -1,3 +1,4 @@
+﻿import './Results.scss';
 import React from 'react';
 import { Quote } from 'lucide-react';
 import { SectionHeading } from './ui/SectionHeading';

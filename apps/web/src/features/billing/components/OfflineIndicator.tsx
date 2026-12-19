@@ -1,3 +1,4 @@
+import './OfflineIndicator.scss';
 import React, { useState } from 'react';
 import { CloudOff, RefreshCw, Wifi, WifiOff } from 'lucide-react';
 import { useBillingStore } from '@/features/billing/services/billingStore';

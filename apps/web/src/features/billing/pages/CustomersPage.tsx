@@ -1,3 +1,4 @@
+import './CustomersPage.scss';
 import React, { useMemo, useState } from 'react';
 import { Building2, Edit3, Phone, Plus, Search, Users, X } from 'lucide-react';
 import { formatMinorUnits } from '@peakybiller/core';

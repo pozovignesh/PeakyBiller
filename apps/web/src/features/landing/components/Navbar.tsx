@@ -1,3 +1,4 @@
+﻿import './Navbar.scss';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Logo } from './ui/Logo';

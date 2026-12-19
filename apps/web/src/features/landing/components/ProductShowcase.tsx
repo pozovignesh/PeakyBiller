@@ -1,3 +1,4 @@
+﻿import './ProductShowcase.scss';
 import React, { useState } from 'react';
 import { ArrowRight, Check } from 'lucide-react';
 import { SectionHeading } from './ui/SectionHeading';
@@ -16,7 +17,7 @@ export const ProductShowcase: React.FC = () => {
         <Reveal>
           <SectionHeading
             index="01"
-            eyebrow="One platform · every screen"
+            eyebrow="One platform Â· every screen"
             title="Every counter job, in one calm screen"
             body="Billing, stock, GST, payments and reports. The same account opens on the web, on a desktop counter, and on a phone or tablet in the aisle."
           />

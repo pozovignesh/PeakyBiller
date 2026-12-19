@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { NavLink, Outlet } from 'react-router-dom';
+import './AdminLayout.scss';
 import {
   BarChart3,
   Building2,

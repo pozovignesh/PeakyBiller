@@ -1,3 +1,4 @@
+﻿import './PricingPage.scss';
 import React, { useState } from 'react';
 import { Check, Flame } from 'lucide-react';
 import { Navbar } from '../components/Navbar';

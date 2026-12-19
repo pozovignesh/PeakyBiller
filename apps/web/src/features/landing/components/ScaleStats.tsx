@@ -1,3 +1,4 @@
+﻿import './ScaleStats.scss';
 import React from 'react';
 import { Reveal } from './ui/Reveal';
 import { platformCards, stats } from '../data/content';

@@ -1,3 +1,4 @@
+﻿import './LandingRoutes.scss';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import './styles/landing.scss';
@@ -10,10 +11,10 @@ import { ContactPage } from './pages/ContactPage';
 import { LoginPage } from './pages/LoginPage';
 
 const routeTitles: Record<string, string> = {
-  '/': 'PeakyBiller | Fast Bills, Every Time — GST Billing & POS for Indian Counters',
-  '/features': 'Features | PeakyBiller — Billing, Inventory, GST & UPI POS',
-  '/solutions': 'Solutions | PeakyBiller — Built for Kirana, Pharmacy, Cafe & Retail',
-  '/pricing': 'Pricing | PeakyBiller — Simple Plans Per Counter',
+  '/': 'PeakyBiller | Fast Bills, Every Time â€” GST Billing & POS for Indian Counters',
+  '/features': 'Features | PeakyBiller â€” Billing, Inventory, GST & UPI POS',
+  '/solutions': 'Solutions | PeakyBiller â€” Built for Kirana, Pharmacy, Cafe & Retail',
+  '/pricing': 'Pricing | PeakyBiller â€” Simple Plans Per Counter',
   '/contact': 'Contact Us & Book a Demo | PeakyBiller',
   '/login': 'Login to Your Counter | PeakyBiller',
 };

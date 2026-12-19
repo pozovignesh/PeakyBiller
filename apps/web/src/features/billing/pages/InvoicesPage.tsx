@@ -1,3 +1,4 @@
+import './InvoicesPage.scss';
 import React, { useMemo, useState } from 'react';
 import {
   Ban,

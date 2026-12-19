@@ -1,3 +1,4 @@
+﻿import './Outcomes.scss';
 import React from 'react';
 import { SectionHeading } from './ui/SectionHeading';
 import { Button } from './ui/Button';
@@ -5,10 +6,10 @@ import { Reveal } from './ui/Reveal';
 import { outcomes } from '../data/content';
 
 const day = [
-  { time: '9:02', text: 'Shop opened · 0 pending bills' },
-  { time: '13:40', text: 'Highest sale ₹18,600 · Counter 1' },
+  { time: '9:02', text: 'Shop opened Â· 0 pending bills' },
+  { time: '13:40', text: 'Highest sale â‚¹18,600 Â· Counter 1' },
   { time: '18:15', text: 'Low stock: 4 items ordered' },
-  { time: '21:30', text: 'Day closed · GST draft ready' },
+  { time: '21:30', text: 'Day closed Â· GST draft ready' },
 ];
 
 export const Outcomes: React.FC = () => {
@@ -49,7 +50,7 @@ export const Outcomes: React.FC = () => {
         <Reveal delay={80} className="mt-7 flex flex-wrap items-end justify-between gap-5">
           <div className="outcomes-div-4 outcome-collection">
             <span className="label">Today&apos;s collection</span>
-            <p className="num font-display text-[2.1rem] leading-none text-ink">₹1,84,250</p>
+            <p className="num font-display text-[2.1rem] leading-none text-ink">â‚¹1,84,250</p>
           </div>
           <div className="outcomes-div-5 outcome-actions flex items-center gap-4">
             <span className="num text-[0.8rem] font-semibold text-rust">+18% vs last week</span>

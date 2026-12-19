@@ -1,0 +1,6 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.pb-invoice-receipt-modal {
+  font-family: $pb-font-sans;
+}

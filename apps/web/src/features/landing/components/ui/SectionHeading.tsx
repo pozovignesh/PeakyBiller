@@ -1,3 +1,4 @@
+﻿import './SectionHeading.scss';
 import React from 'react';
 
 interface SectionHeadingProps {
